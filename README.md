@@ -39,7 +39,7 @@
 Обновленное дерево выводится на экран.
 
 ### Тестирование
-*Скриншоты результата работы программы 
+![task1](https://github.com/givemedovkn/lab4/blob/main/img/test1.png) 
 
 # Задание 2
 
@@ -79,5 +79,7 @@
 Вызывается функция подсчета. Количество найденных элементов выводится на экран.
 
 ### Тестирование
-*Скриншоты результата работы программы
+![task2](https://github.com/givemedovkn/lab4/blob/main/img/test2.1.png) 
+![task2](https://github.com/givemedovkn/lab4/blob/main/img/test2.3.png) 
+
 
